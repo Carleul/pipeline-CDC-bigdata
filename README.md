@@ -1,10 +1,10 @@
-# Pipeline CDC: PostgreSQL → Debezium → Kafka → PyFlink → Data Lake (Alarik)
+# Pipeline CDC: PostgreSQL > Debezium > Kafka > PyFlink > Data Lake (Alarik)
 
-Trabalho da disciplina de Big Data (Prof. Me. Fahad Kalil).
+Trabalho da disciplina de Big Data.
 
-## Integrantes
+## Aluno
 
-| Carlo Brugali Guterres - 1136239 |
+Carlo Brugali Guterres - 1136239
 
 ## Visão geral
 
