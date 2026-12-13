@@ -1,0 +1,18 @@
+{
+    "connector.class": "io.debezium.connector.postgresql.PostgresConnector",
+    "database.hostname": "postgres",
+    "database.port": "5432",
+    "database.user": "admin",
+    "database.password": "<configure-localmente>",
+    "database.dbname": "bigdata",
+    "topic.prefix": "cdc",
+    "plugin.name": "pgoutput",
+    "publication.name": "pub_clientes_lake",
+    "slot.name": "clientes_lake_slot",
+    "table.include.list": "public.clientes_lake",
+    "snapshot.mode": "initial",
+    "decimal.handling.mode": "string",
+    "tombstones.on.delete": "false",
+    "key.converter.schemas.enable": "false",
+    "value.converter.schemas.enable": "false"
+  }
